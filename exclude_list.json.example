@@ -1,0 +1,6 @@
+[
+  "@spam_user",
+  "@another_user_to_exclude",
+  "handle_without_at_sign",
+  "@john_doe"
+]
